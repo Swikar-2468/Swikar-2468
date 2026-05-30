@@ -1,6 +1,5 @@
 # 💫 About Me:
-I am a computer engineering student very enthusiastic about AI and machine learning.<br><br>
-
+Computer Engineering graduate and an aspiring AI engineer passionate about AI, NLP, and low-resource language technologies. Experienced in developing machine learning and transformer-based NLP projects, with a growing focus on LLMs, backend development, and AI deployment. Always exploring new ideas and building practical solutions through code. <br><br>
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/swikar.basnet.2468) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/swikar-basnet) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:swikarbasnet30@gmail.com) 
